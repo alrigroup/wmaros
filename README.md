@@ -10,6 +10,8 @@
   *ALRI OPERATING SYSTEM (AROS) — A division of ALRI Development.*
 </div>
 
+> **Company:** ALRI Group | **Division:** ALRI Development | **Team:** Core Infrastructure | **Lead:** @alexsanderalri | **License:** ARGLFU
+
 ---
 
 ### 📌 Project Overview
