@@ -8,7 +8,7 @@
     "version": "0.0.0",
     "license": "ARGLFU",
     "status": "stable",
-    "updated_at": "2026-05-05T20:55:07.000Z",
+    "updated_at": "2026-12-10T22:45:05.000Z",
     "tags": [],
     "description": "Engineered by AROS",
     "lead": "alexsanderalri"
@@ -202,8 +202,8 @@
     }
   ],
   "source": {
-    "docs_ref": "f8f4765cfc9df744aa87319a75d044df01a9fa8e",
-    "docs_updated_at": "2026-05-05T20:55:07.000Z",
+    "docs_ref": "3648783fef302ee399e39049fb7bf9f67b85b6dc",
+    "docs_updated_at": "2026-12-10T22:45:05.000Z",
     "ownership": {
       "path": "alri-responsibility.arord",
       "sha256": "6011dfd8021ced4ec2dc605722a8593d1c1905afa3586447f287565486a6a5bf"
